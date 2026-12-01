@@ -5,7 +5,7 @@ name = "pypi"
 
 [packages]
 flask = "==3.1.*"
-gunicorn = "==26.2.*"
+gunicorn = "==27.0.*"
 markupsafe = "==3.0.4"
 requests = "==2.34.*"
 
